@@ -69,7 +69,10 @@
     if (e.key === 'Escape' && activeModal) closeModal(activeModal);
   });
 
-  // ---------- YouTube Video Lightbox ----------
+  // ---------- YouTube Inline Featured Switcher ----------
+  const featIframe = document.getElementById('featured-yt-iframe');
+  const featTitle = document.getElementById('featured-yt-title');
+  const featMeta = document.getElementById('featured-yt-meta');
   const videoModal = document.getElementById('video-modal');
   const vmTitle = document.getElementById('vm-title');
   const vmCaption = document.getElementById('vm-caption');
@@ -78,12 +81,88 @@
     btn.addEventListener('click', () => {
       const id = btn.getAttribute('data-yt-id');
       const title = btn.getAttribute('data-video-title') || 'Amrita Hospital Video';
+      const meta = btn.getAttribute('data-yt-meta') || '';
+
+      if (featIframe && btn.classList.contains('yt-card')) {
+        featIframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
+        featIframe.title = title;
+        if (featTitle) featTitle.textContent = title;
+        if (featMeta) featMeta.textContent = meta;
+        document.querySelectorAll('.yt-card').forEach((c) => c.classList.remove('is-playing'));
+        btn.classList.add('is-playing');
+        featIframe.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
       vmTitle.textContent = title;
       vmCaption.textContent = title;
       vmStage.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0" title="${escapeHtml(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
       openModal(videoModal);
     });
   });
+
+  // ---------- English / हिन्दी Language Toggle (Spotlight Pattern) ----------
+  const langBtn = document.getElementById('lang-toggle');
+  const hiDict = {
+    emergency: '<strong>आपातकाल?</strong> सीने में दर्द या सांस लेने में तकलीफ हो तो ऑनलाइन प्रतीक्षा न करें — तुरंत आपातकालीन चिकित्सा सहायता लें।',
+    heroEyebrow: 'अमृता अस्पताल, फरीदाबाद • कार्डियक साइंसेज',
+    heroTitle: 'हम आपके दिल का खास ख्याल रखते हैं<br /><span class="hl-red-light">क्योंकि DIL MATTERS</span>',
+    heroSub: 'क्योंकि जो कुछ भी मायने रखता है, उसकी शुरुआत यहीं से होती है।',
+    ctaCheckIn: 'हार्ट चेक-इन करें',
+    ctaCheckInArrow: 'हार्ट चेक-इन करें →',
+    ctaVideos: 'वीडियो देखें',
+    ctaBook: 'अपॉइंटमेंट बुक करें',
+    formTitle: 'आइए बात करें',
+    formSub: 'हमारी कार्डियक डेस्क से कॉलबैक का अनुरोध करें।',
+    formSubmit: 'कॉलबैक का अनुरोध करें',
+    formHelp: 'तुरंत सहायता चाहिए?',
+    statBeds: 'अस्पताल बेड',
+    statSpec: 'विशेषज्ञताएँ',
+    statCCU: 'मॉनिटर्ड CCU',
+    statEmer: 'कार्डियक इमरजेंसी',
+    procTitle: 'उन्नत हृदय प्रक्रियाएँ',
+    procSub: 'अमृता अस्पताल, फरीदाबाद में उपलब्ध विशेष और जटिल हृदय उपचार।',
+    procLink: 'कार्डियक साइंसेज देखें →',
+    watchTitle: 'देखें और समझें: Dil Matters',
+    watchSub: 'अमृता अस्पताल, फरीदाबाद से सीधे हृदय स्वास्थ्य चर्चाएँ, पॉडकास्ट और रील्स।',
+    watchMore: 'यूट्यूब पर और देखें →',
+    reelsTitle: 'त्वरित हृदय स्वास्थ्य रील्स',
+    stepsTitle: 'दिल की देखभाल के 4 आसान कदम',
+    s1Title: 'दिल की सुनो',
+    s1Desc: 'शरीर के संकेतों और लक्षणों को अनदेखा न करें।',
+    s1Link: 'चेक-इन शुरू करें →',
+    s2Title: 'दिल की सुरक्षा',
+    s2Desc: 'बीपी, शुगर और कोलेस्ट्रॉल की नियमित जाँच कराएँ।',
+    s2Link: 'जाँच बुक करें →',
+    s3Title: 'दिल का इलाज',
+    s3Desc: 'जरूरत होने पर सही समय पर विशेषज्ञ कार्डियोलॉजिस्ट से मिलें।',
+    s3Link: 'प्रक्रियाएँ देखें →',
+    s4Title: 'दिल से जियो',
+    s4Desc: 'टहलना, स्वस्थ आदतें और फॉलो-अप जारी रखें।',
+    s4Link: 'फॉलो-अप बुक करें →',
+    specTitle: 'विशेषज्ञताएँ',
+    bandTitle: 'अपनों के लिए धड़कते हैं।<br />अपने दिल का ख्याल भी रखिए।',
+    awareNote: 'यह चेक-इन केवल जागरूकता के लिए है — मेडिकल स्कोर या निदान नहीं।',
+    bandFormTitle: 'अपॉइंटमेंट का अनुरोध करें',
+    legalNote: 'केवल जागरूकता के लिए — चिकित्सकीय सलाह, निदान या आपातकालीन उपचार का विकल्प नहीं। सीने में दर्द या सांस लेने में तकलीफ होने पर तुरंत आपातकालीन विभाग में जाएँ।'
+  };
+  const enDict = {};
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    enDict[el.getAttribute('data-i18n')] = el.innerHTML;
+  });
+  let currentLang = 'en';
+  if (langBtn) {
+    langBtn.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'hi' : 'en';
+      document.documentElement.lang = currentLang;
+      langBtn.textContent = currentLang === 'en' ? 'हिन्दी' : 'English';
+      const dict = currentLang === 'hi' ? hiDict : enDict;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+    });
+  }
 
   // ---------- Booking Modal ----------
   const bookingModal = document.getElementById('booking-modal');
@@ -178,6 +257,7 @@
       e.preventDefault();
       const nameIn = form.querySelector('input[name="name"]');
       const phoneIn = form.querySelector('input[name="phone"]');
+      const cityIn = form.querySelector('input[name="city"]');
       const svcIn = form.querySelector('select[name="service"]');
       const noteIn = form.querySelector('input[name="contextNote"]');
       const submitBtn = form.querySelector('button[type="submit"]');
@@ -186,6 +266,7 @@
 
       const name = (nameIn.value || '').trim();
       const phone = cleanPhone(phoneIn.value || '');
+      const city = cityIn ? (cityIn.value || '').trim() : '';
       if (name.length < 2) { err.textContent = 'Please enter patient / caller full name.'; nameIn.focus(); return; }
       if (!/^[6-9]\d{9}$/.test(phone)) { err.textContent = 'Please enter a valid 10-digit Indian mobile number.'; phoneIn.focus(); return; }
 
@@ -195,12 +276,15 @@
       submitBtn.textContent = 'Submitting...';
 
       const ref = 'AHF-' + String(Math.floor(100000 + Math.random() * 900000));
+      const noteParts = [];
+      if (noteIn && noteIn.value) noteParts.push(noteIn.value);
+      if (city) noteParts.push(`City: ${city}`);
       const payload = {
         ref,
         name,
         phone,
         service: svcIn.value,
-        contextNote: noteIn ? noteIn.value : '',
+        contextNote: noteParts.join(' | '),
         sourceForm: form.getAttribute('data-booking-form') || 'web'
       };
 
