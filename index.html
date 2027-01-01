@@ -6,10 +6,25 @@
   <meta name="theme-color" content="#0F3787" />
   <title>Hum Apke dil ka khas khyal rkhte hai, kyuki DIL MATTERS | Amrita Hospital, Faridabad</title>
   <meta name="description" content="Hum Apke dil ka khas khyal rkhte hai, kyuki DIL MATTERS. Because everything that matters, starts there. Advanced cardiac procedures, heart health talks, and appointments at Amrita Hospital, Faridabad." />
+
+  <!-- Open Graph / WhatsApp Share Preview Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dil Matters — Amrita Hospital, Faridabad" />
+  <meta property="og:title" content="Hum Apke dil ka khas khyal rkhte hai, kyuki DIL MATTERS" />
+  <meta property="og:description" content="Because everything that matters, starts there. Explore advanced cardiac care, watch heart health talks, and book a consultation at Amrita Hospital, Faridabad." />
+  <meta property="og:url" content="https://poonjisharma.github.io/dil-matters/" />
+  <meta property="og:image" content="https://poonjisharma.github.io/dil-matters/assets/dil-matters-og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hum Apke dil ka khas khyal rkhte hai, kyuki DIL MATTERS" />
+  <meta name="twitter:description" content="Because everything that matters, starts there. Amrita Hospital, Faridabad Cardiac Sciences." />
+  <meta name="twitter:image" content="https://poonjisharma.github.io/dil-matters/assets/dil-matters-og.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -17,7 +32,7 @@
   <!-- Top Emergency Strip -->
   <div class="top-strip" role="region" aria-label="Emergency notice">
     <div class="container top-strip-inner">
-      <span><strong>Emergency?</strong> Chest pain or breathlessness &mdash; don&rsquo;t wait online. Seek immediate emergency care.</span>
+      <span data-i18n="emergency"><strong>Emergency?</strong> Chest pain or breathlessness &mdash; don&rsquo;t wait online. Seek immediate emergency care.</span>
       <div class="top-strip-actions">
         <button type="button" class="view-toggle-btn" id="open-mobile-preview" aria-label="Switch to mobile view preview">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -26,12 +41,12 @@
           </svg>
           <span>Mobile View</span>
         </button>
-        <a href="tel:01294966900" class="top-call">Call 0129-4966900</a>
+        <a href="tel:01294966900" class="top-call">0129-4966900</a>
       </div>
     </div>
   </div>
 
-  <!-- Dual-Logo Navigation -->
+  <!-- Minimal Spotlight Header (Zero Distractions: Dual Logos + Language Toggle + Call) -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <div class="brand-pair">
@@ -44,143 +59,214 @@
         </a>
       </div>
 
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#procedures">Procedures</a>
-        <a href="#watch">Videos &amp; Reels</a>
-        <a href="#steps">4 Steps</a>
-        <a href="#specialities">Specialities</a>
-      </nav>
-
       <div class="header-right">
-        <button class="btn btn-orange btn-sm" type="button" data-open-booking="Adult Cardiology Consultation">
-          Book Appointment
+        <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language between English and Hindi">
+          हिन्दी
         </button>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="3" y1="7" x2="21" y2="7"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="17" x2="21" y2="17"></line>
+        <a href="tel:01294966900" class="header-phone">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
           </svg>
-        </button>
+          <span>0129-4966900</span>
+        </a>
       </div>
     </div>
-
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-      <a href="#procedures">Advanced Procedures</a>
-      <a href="#watch">Videos &amp; Reels</a>
-      <a href="#steps">4 Steps of Heart Care</a>
-      <a href="#specialities">Specialities</a>
-      <a href="#book">Book Appointment</a>
-    </nav>
   </header>
 
   <main id="main-content">
-    <!-- 01. CLEAN HERO WITH BIG DIL MATTERS LOGO -->
-    <section class="hero-logo" aria-labelledby="hero-title">
-      <div class="container hero-logo-grid">
-        <div class="hero-logo-copy">
-          <p class="hero-logo-eyebrow">Amrita Hospital, Faridabad</p>
-          <h1 id="hero-title">
+    <!-- 01. SPOTLIGHT HERO WITH BIG LOGO + INLINE "LET'S TALK" FORM -->
+    <section class="hero-spotlight" aria-labelledby="hero-title">
+      <div class="container hero-spot-grid">
+        <div class="hero-spot-left">
+          <img class="hero-big-logo" src="assets/dil-matters-logo.jpg" alt="Dil Matters — Care for Every Heart" fetchpriority="high" />
+          <p class="hero-logo-eyebrow" data-i18n="heroEyebrow">Amrita Hospital, Faridabad &bull; Cardiac Sciences</p>
+          <h1 id="hero-title" data-i18n="heroTitle">
             Hum Apke dil ka khas khyal rkhte hai<br />
             <span class="hl-red-light">kyuki DIL MATTERS</span>
           </h1>
-          <p class="hero-logo-sub">
+          <p class="hero-logo-sub" data-i18n="heroSub">
             Because everything that matters, starts there.
           </p>
 
           <div class="hero-btns">
-            <button class="btn btn-orange btn-lg" type="button" data-open-booking="Adult Cardiology Consultation">
-              Book Appointment
-            </button>
-            <button class="btn btn-blue-outline btn-lg" type="button" data-open-heart-score>
+            <button class="btn btn-blue-outline btn-lg" type="button" data-open-heart-score data-i18n="ctaCheckIn">
               Take Heart Check-In
             </button>
+            <a class="btn btn-ghost btn-lg" href="#watch" data-i18n="ctaVideos">
+              Watch Videos
+            </a>
           </div>
         </div>
 
-        <div class="hero-logo-mark">
-          <img src="assets/dil-matters-logo.jpg" alt="Dil Matters — Care for Every Heart" fetchpriority="high" />
+        <!-- Inline Above-the-Fold Callback Form (Spotlight Pattern) -->
+        <aside class="hero-form-card" aria-labelledby="hero-form-title">
+          <h2 id="hero-form-title" data-i18n="formTitle">Let&rsquo;s Talk</h2>
+          <p class="hero-form-sub" data-i18n="formSub">Request a quick callback from our cardiac desk.</p>
+          <form class="booking-form" data-booking-form="hero" novalidate>
+            <input name="name" type="text" autocomplete="name" placeholder="Full Name *" aria-label="Full Name" required />
+            <input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit Mobile Number *" aria-label="Mobile Number" maxlength="14" required />
+            <input name="city" type="text" autocomplete="address-level2" placeholder="City (Optional, e.g. Faridabad)" aria-label="City" />
+            <select name="service" aria-label="Preferred Consultation" required>
+              <option value="Adult Cardiology OPD">Adult Cardiology OPD</option>
+              <option value="Preventive Heart Check-Up">Preventive Heart Check-Up</option>
+              <option value="Advanced Cardiac Procedure (TAVR / MitraClip / Leadless Pacemaker)">Advanced Procedure (TAVR / MitraClip / Leadless)</option>
+              <option value="Specialised Cardiac Clinic">Arrhythmia / Heart Failure / Vascular Clinic</option>
+              <option value="Diagnostic Heart Tests">TMT / Echo / Holter Diagnostics</option>
+              <option value="CVTS / Paediatric Cardiology">CVTS / Paediatric Cardiology</option>
+              <option value="Second Opinion">Second Opinion</option>
+            </select>
+            <p class="form-error" aria-live="polite"></p>
+            <button class="btn btn-orange btn-block btn-lg" type="submit" data-i18n="formSubmit">Request Callback</button>
+          </form>
+          <div class="booking-success" hidden role="status" aria-live="polite"></div>
+          <p class="hero-form-foot">
+            <span data-i18n="formHelp">Need help now?</span> <a href="tel:01294966900">0129-4966900</a>
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 02. KEY HOSPITAL MILESTONES & ACCREDITATIONS (Verified Spotlight Proof Strip) -->
+    <section class="proof-band" aria-label="Hospital highlights and accreditations">
+      <div class="container proof-inner">
+        <div class="proof-stats">
+          <div class="proof-stat">
+            <strong>2,600</strong>
+            <span data-i18n="statBeds">Hospital Beds</span>
+          </div>
+          <div class="proof-stat">
+            <strong>81</strong>
+            <span data-i18n="statSpec">Specialities</span>
+          </div>
+          <div class="proof-stat">
+            <strong>30-Bed</strong>
+            <span data-i18n="statCCU">Monitored CCU</span>
+          </div>
+          <div class="proof-stat">
+            <strong>24&times;7</strong>
+            <span data-i18n="statEmer">Cardiac Emergency</span>
+          </div>
+        </div>
+        <div class="proof-seals">
+          <img src="assets/nabh-logo.png" alt="NABH Accredited" />
+          <img src="assets/nabl-logo.png" alt="NABL Accredited MC-5599" />
         </div>
       </div>
     </section>
 
-    <!-- Quiet Trust Strip -->
-    <div class="trust-strip">
-      <div class="container trust-strip-inner">
-        <div class="trust-badges">
-          <img src="assets/nabh-logo.png" alt="NABH Accredited" />
-          <img src="assets/nabl-logo.png" alt="NABL Accredited MC-5599" />
-        </div>
-        <p class="trust-facts">
-          <span>24&times;7 Emergency Cardiac Care</span>
-          <span class="dot" aria-hidden="true">&bull;</span>
-          <span>30-Bed Centrally Monitored CCU</span>
-          <span class="dot" aria-hidden="true">&bull;</span>
-          <span>Sector 88, Faridabad</span>
-        </p>
-        <a class="trust-call-link" href="tel:01294966900">
-          Call 0129-4966900
-        </a>
-      </div>
-    </div>
-
-    <!-- 02. ADVANCED & COMPLEX CARDIAC PROCEDURES (Replaced Image 4!) -->
+    <!-- 03. ADVANCED CARDIAC PROCEDURES (With Custom Line Icons) -->
     <section class="section" id="procedures" aria-labelledby="proc-title">
       <div class="container">
         <div class="heading-row heading-row-split">
           <div>
-            <h2 id="proc-title">Advanced Cardiac Procedures</h2>
-            <p>Specialised, complex heart interventions available at Amrita Hospital, Faridabad.</p>
+            <h2 id="proc-title" data-i18n="procTitle">Advanced Cardiac Procedures</h2>
+            <p data-i18n="procSub">Specialised, complex heart interventions available at Amrita Hospital, Faridabad.</p>
           </div>
-          <a class="plain-link" href="https://www.amritahospitals.org/faridabad/department/centres-of-excellences/cardiac-sciences" target="_blank" rel="noopener noreferrer">
+          <a class="plain-link" href="https://www.amritahospitals.org/faridabad/department/centres-of-excellences/cardiac-sciences" target="_blank" rel="noopener noreferrer" data-i18n="procLink">
             Explore Cardiac Sciences &rarr;
           </a>
         </div>
 
         <div class="proc-grid">
           <article class="proc-card">
+            <div class="proc-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="4" width="10" height="16" rx="5"></rect>
+                <path d="M9.5 12h1.3l1-2.5 1.4 5 1-2.5h1.3"></path>
+              </svg>
+            </div>
             <span class="proc-tag">Leadless</span>
             <h3>Leadless Pacemaker</h3>
             <p>Miniaturised, catheter-delivered pacemaker implanted directly inside the heart without chest incision or leads.</p>
           </article>
 
           <article class="proc-card">
+            <div class="proc-icon icon-red" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12c4-5 12-5 16 0"></path>
+                <path d="M4 12c4 5 12 5 16 0"></path>
+                <line x1="12" y1="8" x2="12" y2="16"></line>
+                <line x1="9" y1="9" x2="9" y2="15"></line>
+                <line x1="15" y1="9" x2="15" y2="15"></line>
+              </svg>
+            </div>
             <span class="proc-tag">Coronary</span>
             <h3>Complex Angioplasty</h3>
             <p>Advanced catheter-based stenting for heavily calcified, bifurcation, or multi-vessel coronary blockages.</p>
           </article>
 
           <article class="proc-card">
+            <div class="proc-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2 12 6 12 8.5 5 12 19 15 9 17.5 12 22 12"></polyline>
+              </svg>
+            </div>
             <span class="proc-tag">Rhythm</span>
             <h3>Complex Arrhythmia EPS / RFA Ablation</h3>
             <p>Electrophysiology study and targeted radiofrequency ablation for complex heart rhythm disorders.</p>
           </article>
 
           <article class="proc-card">
+            <div class="proc-icon icon-red" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="6" width="12" height="12" rx="3"></rect>
+                <path d="M16 10h2a2 2 0 0 1 2 2v6"></path>
+                <path d="M7.5 12h1.5l1-2 1.5 4 1-2h1.5"></path>
+              </svg>
+            </div>
             <span class="proc-tag">Devices</span>
             <h3>Complex Device Implantation</h3>
             <p>Specialised cardiac devices including ICD, CRT-P / CRT-D, and physiological pacing systems.</p>
           </article>
 
           <article class="proc-card">
+            <div class="proc-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8"></circle>
+                <path d="M12 4v8l5.6 5.6"></path>
+                <path d="M12 12l-5.6 5.6"></path>
+              </svg>
+            </div>
             <span class="proc-tag">Structural</span>
             <h3>TAVR</h3>
             <p>Transcatheter Aortic Valve Replacement &mdash; minimally invasive valve replacement without open-heart surgery.</p>
           </article>
 
           <article class="proc-card">
+            <div class="proc-icon icon-red" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"></path>
+                <circle cx="12" cy="12" r="2.5"></circle>
+              </svg>
+            </div>
             <span class="proc-tag">Structural</span>
             <h3>PTMVR</h3>
             <p>Percutaneous Transcatheter Mitral Valve Replacement for complex mitral valve conditions.</p>
           </article>
 
           <article class="proc-card">
+            <div class="proc-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 7v10"></path>
+                <path d="M16 7v10"></path>
+                <path d="M8 12h8"></path>
+                <circle cx="8" cy="6" r="1.5"></circle>
+                <circle cx="16" cy="6" r="1.5"></circle>
+              </svg>
+            </div>
             <span class="proc-tag">Valve Repair</span>
             <h3>MitraClip</h3>
             <p>Catheter-based mitral valve repair designed to reduce severe leakage in selected patients.</p>
           </article>
 
           <article class="proc-card">
+            <div class="proc-icon icon-red" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="12" rx="8" ry="5"></ellipse>
+                <line x1="2" y1="12" x2="4" y2="12"></line>
+                <line x1="20" y1="12" x2="22" y2="12"></line>
+              </svg>
+            </div>
             <span class="proc-tag">Valvular</span>
             <h3>Balloon Valvuloplasty</h3>
             <p>Non-surgical balloon dilation procedure to open narrowed heart valves and improve blood flow.</p>
@@ -189,22 +275,37 @@
       </div>
     </section>
 
-    <!-- 03. WATCH & UNDERSTAND: DIL MATTERS (Exact Amrita YouTube Videos + Reels!) -->
+    <!-- 04. WATCH & UNDERSTAND: INLINE FEATURED VIDEO + PLAYLIST + REELS -->
     <section class="section section-tint" id="watch" aria-labelledby="watch-title">
       <div class="container">
         <div class="heading-row heading-row-split">
           <div>
-            <h2 id="watch-title">Watch &amp; Understand: Dil Matters</h2>
-            <p>Heart health talks, podcasts &amp; short reels straight from Amrita Hospital, Faridabad.</p>
+            <h2 id="watch-title" data-i18n="watchTitle">Watch &amp; Understand: Dil Matters</h2>
+            <p data-i18n="watchSub">Heart health talks, podcasts &amp; short reels straight from Amrita Hospital, Faridabad.</p>
           </div>
-          <a class="plain-link" href="https://www.youtube.com/@amritahospitalfaridabad/search?query=heart" target="_blank" rel="noopener noreferrer">
+          <a class="plain-link" href="https://www.youtube.com/@amritahospitalfaridabad/search?query=heart" target="_blank" rel="noopener noreferrer" data-i18n="watchMore">
             More on YouTube &rarr;
           </a>
         </div>
 
-        <!-- 3 Featured YouTube Videos -->
+        <!-- Inline Visible Featured Video (Spotlight Pattern) -->
+        <div class="featured-embed">
+          <iframe
+            id="featured-yt-iframe"
+            src="https://www.youtube.com/embed/tLfP7xUu3oE?rel=0"
+            title="Risk factors leading to heart diseases | Amrita Hospital, Faridabad"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+          <div class="featured-embed-bar">
+            <strong id="featured-yt-title">Risk Factors Leading to Heart Diseases &mdash; Dr. Vivek Chaturvedi</strong>
+            <span id="featured-yt-meta">1:25 &bull; 16K views</span>
+          </div>
+        </div>
+
+        <!-- 3 Selectable YouTube Videos -->
         <div class="yt-grid swipe-row">
-          <button class="yt-card" type="button" data-yt-id="DGfnbB6GNeU" data-video-title="From Heart to Heart | Amrita Health Talk | Podcast Series">
+          <button class="yt-card" type="button" data-yt-id="DGfnbB6GNeU" data-yt-meta="40:10 &bull; 1.5K views" data-video-title="From Heart to Heart | Amrita Health Talk | Podcast Series">
             <div class="yt-thumb">
               <img src="assets/yt-DGfnbB6GNeU.jpg" alt="From Heart to Heart podcast series" loading="lazy" />
               <span class="play-badge" aria-hidden="true">
@@ -218,7 +319,7 @@
             </div>
           </button>
 
-          <button class="yt-card" type="button" data-yt-id="tLfP7xUu3oE" data-video-title="Risk factors leading to heart diseases | Amrita Hospital, Faridabad">
+          <button class="yt-card is-playing" type="button" data-yt-id="tLfP7xUu3oE" data-yt-meta="1:25 &bull; 16K views" data-video-title="Risk factors leading to heart diseases | Amrita Hospital, Faridabad">
             <div class="yt-thumb">
               <img src="assets/yt-tLfP7xUu3oE.jpg" alt="Risk factors leading to heart diseases — Dr Vivek Chaturvedi" loading="lazy" />
               <span class="play-badge" aria-hidden="true">
@@ -232,7 +333,7 @@
             </div>
           </button>
 
-          <button class="yt-card" type="button" data-yt-id="LUN5mNyGx94" data-video-title="Congenital Heart Diseases - Challenges & Advancements | Amrita Hospital, Faridabad">
+          <button class="yt-card" type="button" data-yt-id="LUN5mNyGx94" data-yt-meta="4:10 &bull; 11K views" data-video-title="Congenital Heart Diseases - Challenges & Advancements | Amrita Hospital, Faridabad">
             <div class="yt-thumb">
               <img src="assets/yt-LUN5mNyGx94.jpg" alt="Congenital Heart Diseases — Challenges and Advancements" loading="lazy" />
               <span class="play-badge" aria-hidden="true">
@@ -247,10 +348,10 @@
           </button>
         </div>
 
-        <!-- Short Reels & Instagram Section -->
+        <!-- Instagram Reels -->
         <div class="reels-block">
           <div class="reels-head">
-            <h3>Quick Heart Health Reels</h3>
+            <h3 data-i18n="reelsTitle">Quick Heart Health Reels</h3>
             <a class="plain-link" href="https://www.instagram.com/amritahospitalfaridabad/" target="_blank" rel="noopener noreferrer">
               Follow @amritahospitalfaridabad on Instagram &rarr;
             </a>
@@ -290,47 +391,47 @@
       </div>
     </section>
 
-    <!-- 04. FOUR SIMPLE STEPS -->
+    <!-- 05. FOUR SIMPLE STEPS -->
     <section class="section" id="steps" aria-labelledby="steps-title">
       <div class="container">
         <div class="heading-row">
-          <h2 id="steps-title">Dil ki care ke 4 simple steps</h2>
+          <h2 id="steps-title" data-i18n="stepsTitle">Dil ki care ke 4 simple steps</h2>
         </div>
 
         <ol class="steps-list">
           <li>
             <span class="step-num">01</span>
-            <h3>Dil Ki Suno</h3>
-            <p>Body ke signals aur symptoms ko ignore mat kijiye.</p>
-            <button type="button" class="plain-link" data-open-heart-score>Start check-in &rarr;</button>
+            <h3 data-i18n="s1Title">Dil Ki Suno</h3>
+            <p data-i18n="s1Desc">Body ke signals aur symptoms ko ignore mat kijiye.</p>
+            <button type="button" class="plain-link" data-open-heart-score data-i18n="s1Link">Start check-in &rarr;</button>
           </li>
           <li>
             <span class="step-num">02</span>
-            <h3>Dil Ki Suraksha</h3>
-            <p>BP, sugar aur cholesterol ka regular check-up karayein.</p>
-            <button type="button" class="plain-link" data-open-booking="Preventive Heart Check-Up">Book check-up &rarr;</button>
+            <h3 data-i18n="s2Title">Dil Ki Suraksha</h3>
+            <p data-i18n="s2Desc">BP, sugar aur cholesterol ka regular check-up karayein.</p>
+            <button type="button" class="plain-link" data-open-booking="Preventive Heart Check-Up" data-i18n="s2Link">Book check-up &rarr;</button>
           </li>
           <li>
             <span class="step-num">03</span>
-            <h3>Dil Ka Ilaaj</h3>
-            <p>Zaroorat ho toh sahi cardiologist se sahi samay par milein.</p>
-            <a href="#procedures" class="plain-link">See procedures &rarr;</a>
+            <h3 data-i18n="s3Title">Dil Ka Ilaaj</h3>
+            <p data-i18n="s3Desc">Zaroorat ho toh sahi cardiologist se sahi samay par milein.</p>
+            <a href="#procedures" class="plain-link" data-i18n="s3Link">See procedures &rarr;</a>
           </li>
           <li>
             <span class="step-num">04</span>
-            <h3>Dil Se Jeeyo</h3>
-            <p>Walks, healthy habits aur follow-ups jaari rakhein.</p>
-            <button type="button" class="plain-link" data-open-booking="Follow-Up Consultation">Book follow-up &rarr;</button>
+            <h3 data-i18n="s4Title">Dil Se Jeeyo</h3>
+            <p data-i18n="s4Desc">Walks, healthy habits aur follow-ups jaari rakhein.</p>
+            <button type="button" class="plain-link" data-open-booking="Follow-Up Consultation" data-i18n="s4Link">Book follow-up &rarr;</button>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 05. SPECIALITIES (Headings only, per Image 4) -->
+    <!-- 06. SPECIALITIES (Headings only) -->
     <section class="section section-tint" id="specialities" aria-labelledby="spec-title">
       <div class="container">
         <div class="heading-row heading-row-split">
-          <h2 id="spec-title">Specialities</h2>
+          <h2 id="spec-title" data-i18n="specTitle">Specialities</h2>
           <a class="plain-link" href="https://www.amritahospitals.org/faridabad/department/centres-of-excellences/cardiac-sciences" target="_blank" rel="noopener noreferrer">
             Cardiac Sciences &rarr;
           </a>
@@ -371,23 +472,24 @@
       </div>
     </section>
 
-    <!-- 06. CALLBACK & BOOKING BAND -->
+    <!-- 07. CALLBACK & BOOKING BAND -->
     <section class="book-band" id="book" aria-labelledby="book-title">
       <div class="container book-band-grid">
         <div class="book-band-copy">
-          <h2 id="book-title">Apno ke liye dhadakte hain.<br />Apne dil ka khayal bhi rakhiye.</h2>
+          <h2 id="book-title" data-i18n="bandTitle">Apno ke liye dhadakte hain.<br />Apne dil ka khayal bhi rakhiye.</h2>
           <div class="book-band-meta">
             <a class="call-link-white" href="tel:01294966900">Call 0129-4966900</a>
-            <button class="text-link-white" type="button" data-open-heart-score>Take Heart Check-In &rarr;</button>
+            <button class="text-link-white" type="button" data-open-heart-score data-i18n="ctaCheckInArrow">Take Heart Check-In &rarr;</button>
           </div>
-          <small class="aware-note">Check-in is for awareness only &mdash; not a medical score or diagnosis.</small>
+          <small class="aware-note" data-i18n="awareNote">Check-in is for awareness only &mdash; not a medical score or diagnosis.</small>
         </div>
 
         <div class="book-band-form">
-          <h3>Request an Appointment</h3>
+          <h3 data-i18n="bandFormTitle">Request an Appointment</h3>
           <form class="booking-form" data-booking-form="inline" novalidate>
             <input name="name" type="text" autocomplete="name" placeholder="Full Name *" aria-label="Full Name" required />
             <input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit Mobile Number *" aria-label="Mobile Number" maxlength="14" required />
+            <input name="city" type="text" autocomplete="address-level2" placeholder="City (Optional)" aria-label="City" />
             <select name="service" aria-label="Preferred Consultation" required>
               <option value="Adult Cardiology OPD">Adult Cardiology OPD</option>
               <option value="Preventive Heart Check-Up">Preventive Heart Check-Up</option>
@@ -398,7 +500,7 @@
               <option value="Second Opinion">Second Opinion</option>
             </select>
             <p class="form-error" aria-live="polite"></p>
-            <button class="btn btn-orange btn-block btn-lg" type="submit">Request Callback</button>
+            <button class="btn btn-orange btn-block btn-lg" type="submit" data-i18n="formSubmit">Request Callback</button>
           </form>
           <div class="booking-success" hidden role="status" aria-live="polite"></div>
         </div>
@@ -423,14 +525,14 @@
         <a href="https://www.instagram.com/amritahospitalfaridabad/" target="_blank" rel="noopener noreferrer">Instagram</a>
       </div>
     </div>
-    <div class="container footer-legal">
+    <div class="container footer-legal" data-i18n="legalNote">
       For awareness only &mdash; not a substitute for medical advice, diagnosis, or emergency treatment. In case of chest pain, breathlessness, or suspected heart attack, seek immediate emergency medical attention.
     </div>
   </footer>
 
   <!-- Sticky Mobile Action Bar -->
   <div class="mobile-bar" role="region" aria-label="Quick booking bar">
-    <button class="btn btn-orange mobile-bar-btn" type="button" data-open-booking="Adult Cardiology Consultation">
+    <button class="btn btn-orange mobile-bar-btn" type="button" data-open-booking="Adult Cardiology Consultation" data-i18n="ctaBook">
       Book Appointment
     </button>
     <a class="mobile-bar-call" href="tel:01294966900" aria-label="Call Amrita Hospital 0129-4966900">
@@ -440,7 +542,7 @@
     </a>
   </div>
 
-  <!-- Booking Modal (Connected to Google Sheet webhook config) -->
+  <!-- Booking Modal -->
   <div class="modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="bm-title" hidden>
     <div class="modal-backdrop" data-close-modal></div>
     <div class="modal-sheet">
@@ -454,6 +556,7 @@
       <form class="booking-form" data-booking-form="modal" novalidate>
         <input id="modal-name" name="name" type="text" autocomplete="name" placeholder="Full Name *" aria-label="Full Name" required />
         <input id="modal-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit Mobile Number *" aria-label="Mobile Number" maxlength="14" required />
+        <input id="modal-city" name="city" type="text" autocomplete="address-level2" placeholder="City (Optional)" aria-label="City" />
         <select id="modal-service" name="service" aria-label="Preferred Consultation" required>
           <option value="Adult Cardiology OPD">Adult Cardiology OPD</option>
           <option value="Preventive Heart Check-Up">Preventive Heart Check-Up</option>
@@ -485,7 +588,7 @@
     </div>
   </div>
 
-  <!-- Video Lightbox (YouTube) -->
+  <!-- Video Lightbox (kept for any modal video links) -->
   <div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="vm-title" hidden>
     <div class="modal-backdrop" data-close-modal></div>
     <div class="modal-sheet modal-video">
@@ -565,6 +668,6 @@
     </button>
   </div>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
